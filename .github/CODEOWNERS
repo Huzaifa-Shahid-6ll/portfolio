@@ -1,0 +1,3 @@
+# Review the policy itself against the version on the protected base branch.
+/.github/ @Huzaifa-Shahid-6ll
+/scripts/check-ui.mjs @Huzaifa-Shahid-6ll
